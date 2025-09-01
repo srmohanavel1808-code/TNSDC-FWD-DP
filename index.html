@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>UI/UX Designer Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styles ===== */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: "Poppins", sans-serif;
+
+    }
+
+    body {
+
+      background: #f9f9f9;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    a {
+
+      text-decoration: none;
+
+      color: inherit;
+
+    }
+
+    h1, h2, h3 {
+
+      font-weight: 600;
+
+    }
+
+    section {
+
+      padding: 80px 10%;
+
+    }
+
+    /* ===== Header ===== */
+
+    header {
+
+      position: fixed;
+
+      top: 0;
+
+      width: 100%;
+
+      background: #fff;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      padding: 20px 10%;
+
+      z-index: 1000;
+
+    }
+
+    header h1 {
+
+      font-size: 1.5rem;
+
+      color: #0077ff;
+
+    }
+
+    nav a {
+
+      margin-left: 20px;
+
+      font-size: 1rem;
+
+      font-weight: 500;
+
+    }
+
+    nav a:hover {
+
+      color: #0077ff;
+
+    }
+
+    /* ===== Hero ===== */
+
+    #hero {
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      height: 100vh;
+
+      background: linear-gradient(to right, #0077ff, #00d4ff);
+
+      color: #fff;
+
+      text-align: center;
+
+      flex-direction: column;
+
+    }
+
+    #hero h1 {
+
+      font-size: 3rem;
+
+    }
+
+    #hero p {
+
+      margin: 15px 0;
+
+      font-size: 1.2rem;
+
+    }
+
+    #hero button {
+
+      margin-top: 20px;
+
+      padding: 12px 24px;
+
+      border: none;
+
+      background: #fff;
+
+      color: #0077ff;
+
+      border-radius: 25px;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+    }
+
+    #hero button:hover {
+
+      background: #333;
+
+      color: #fff;
+
+    }
+
+    /* ===== About ===== */
+
+    #about {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 50px;
+
+      flex-wrap: wrap;
+
+    }
+
+    #about img {
+
+      width: 250px;
+
+      border-radius: 50%;
+
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+    }
+
+    #about .content {
+
+      flex: 1;
+
+    }
+
+    /* ===== Skills ===== */
+
+    #skills h2 {
+
+      text-align: center;
+
+      margin-bottom: 40px;
+
+    }
+
+    .skills-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+
+      gap: 20px;
+
+      text-align: center;
+
+    }
+
+    .skill {
+
+      padding: 20px;
+
+      background: #fff;
+
+      border-radius: 12px;
+
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+      transition: 0.3s;
+
+    }
+
+    .skill:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    /* ===== Projects ===== */
+
+    #projects h2 {
+
+      text-align: center;
+
+      margin-bottom: 40px;
+
+    }
+
+    .projects-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+      gap: 25px;
+
+    }
+
+    .project {
+
+      background: #fff;
+
+      border-radius: 12px;
+
+      overflow: hidden;
+
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+      transition: 0.3s;
+
+    }
+
+    .project:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    .project img {
+
+      width: 100%;
+
+      height: 180px;
+
+      object-fit: cover;
+
+    }
+
+    .project .info {
+
+      padding: 15px;
+
+    }
+
+    .project .info h3 {
+
+      margin-bottom: 10px;
+
+      font-size: 1.2rem;
+
+      color: #0077ff;
+
+    }
+
+    /* ===== Contact ===== */
+
+    #contact h2 {
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+    }
+
+    form {
+
+      max-width: 500px;
+
+      margin: auto;
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 15px;
+
+    }
+
+    form input, form textarea {
+
+      padding: 12px;
+
+      border-radius: 8px;
+
+      border: 1px solid #ccc;
+
+      outline: none;
+
+    }
+
+    form button {
+
+      padding: 12px;
+
+      border: none;
+
+      border-radius: 8px;
+
+      background: #0077ff;
+
+      color: #fff;
+
+      cursor: pointer;
+
+      font-size: 1rem;
+
+      transition: 0.3s;
+
+    }
+
+    form button:hover {
+
+      background: #005bb5;
+
+    }
+
+    /* ===== Footer ===== */
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #f1f1f1;
+
+      margin-top: 40px;
+
+    }
+
+    /* Responsive */
+
+    @media(max-width: 768px) {
+
+      #about {
+
+        flex-direction: column;
+
+        text-align: center;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+
+  <header>
+
+    <h1>MyPortfolio</h1>
+
+    <nav>
+
+      <a href="#hero">Home</a>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+
+  <section id="hero">
+
+    <h1>Hi, I'm a UI/UX Designer</h1>
+
+    <p>I design intuitive and user-friendly digital experiences.</p>
+
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+
+  </section>
+
+  <!-- ===== About Section ===== -->
+
+  <section id="about">
+
+    <img src="https://via.placeholder.com/250" alt="Profile Photo" />
+
+    <div class="content">
+
+      <h2>About Me</h2>
+
+      <p>
+
+        I'm a passionate UI/UX designer who loves creating elegant solutions
+
+        for complex problems. With a strong background in design thinking,
+
+        prototyping, and user research, I strive to make digital products
+
+        both beautiful and functional.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill">Wireframing</div>
+
+      <div class="skill">Prototyping</div>
+
+      <div class="skill">User Research</div>
+
+      <div class="skill">Figma</div>
+
+      <div class="skill">Adobe XD</div>
+
+      <div class="skill">Interaction Design</div>
+
+    </div>
+
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+      <div class="project">
+
+        <img src="https://via.placeholder.com/400x200" alt="Project 1" />
+
+        <div class="info">
+
+          <h3>Mobile App Redesign</h3>
+
+          <p>Revamped an e-commerce app for better usability and aesthetics.</p>
+
+        </div>
+
+      </div>
+
+      <div class="project">
+
+        <img src="https://via.placeholder.com/400x200" alt="Project 2" />
+
+        <div class="info">
+
+          <h3>Dashboard UI</h3>
+
+          <p>Designed a clean and minimal analytics dashboard for startups.</p>
+
+        </div>
+
+      </div>
+
+      <div class="project">
+
+        <img src="https://via.placeholder.com/400x200" alt="Project 3" />
+
+        <div class="info">
+
+          <h3>Portfolio Website</h3>
+
+          <p>Created a personal portfolio website for a designer.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+      <input type="text" placeholder="Your Name" required />
+
+      <input type="email" placeholder="Your Email" required />
+
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>© 2025 MyPortfolio | Designed with ❤️</p>
+
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+
+  <script>
+
+    function scrollToSection(id) {
+
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+
+    }
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
